@@ -47,7 +47,7 @@ SCAN_DIRS = [
 ]
 
 # Допустимые расширения для обновления
-ALLOWED_EXT = {".js", ".mjs", ".css", ".json", ".webmanifest", ".woff2", ".svg", ".png", ".mp3"}
+ALLOWED_EXT = {".js", ".mjs", ".css", ".json", ".webmanifest", ".woff2", ".svg", ".png", ".mp3", "wasm", "ico"}
 
 
 def should_skip(rel_path: str) -> bool:

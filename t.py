@@ -1,6 +1,6 @@
 import re, os
 
-URL_PATTERNS = re.compile(r"""wss://[^\s"\'<>]+""")
+URL_PATTERNS = re.compile(r"""wss://api.oneme.ru/websocket""")
 NEW = "wss://economic-louis-bus-instant.trycloudflare.com/websocket"
 
 def log(*a): print(*a, flush=True)

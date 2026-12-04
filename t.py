@@ -1,7 +1,7 @@
 import re, os
 
-URL_PATTERNS = re.compile(r"""wss://luckily.fxtun.ru/websocket""")
-NEW = "http://badland.fxtun.ru"
+URL_PATTERNS = re.compile(r"""http://badland.fxtun.ru""")
+NEW = "wss://badland.fxtun.ru"
 
 def log(*a): print(*a, flush=True)
 JS_FILES = ["BWj-8FBy.js", "RmCTWSHK.js"]
